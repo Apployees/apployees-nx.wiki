@@ -1,5 +1,3 @@
-[[toc]]
-
 Welcome to the apployees-nx wiki!
 
 # Installation

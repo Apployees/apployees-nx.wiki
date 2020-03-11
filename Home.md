@@ -4,7 +4,7 @@ Welcome to the apployees-nx wiki!
 
 ## Task runner
 
-Todo: [whatever](whatever.md)
+Todo: [whatever](test/whatever.md)
 
 ## Webserver
 
